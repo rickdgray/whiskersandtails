@@ -55,6 +55,46 @@ div {
     font-size: 1.5rem;
 }
 
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p,
+    a,
+    li,
+    ul,
+    ol,
+    span,
+    div {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    p,
+    a,
+    li,
+    ul,
+    ol,
+    span,
+    div {
+        font-size: 1rem;
+    }
+}
+
 a {
     text-decoration: none;
 }
@@ -195,6 +235,10 @@ main {
     max-width: 70%;
     margin: auto;
 
+    @media (max-width: 1024px) {
+        max-width: 90%;
+    }
+
     .rescues {
         .rescues-grid {
             padding: 1em;
@@ -204,6 +248,15 @@ main {
             display: grid;
             grid-template-columns: repeat(3, minmax(200px, 1fr));
             gap: 2rem;
+
+            @media (max-width: 1024px) {
+                grid-template-columns: repeat(1, minmax(200px, 1fr));
+            }
+
+            @media (max-width: 768px) {
+                padding: 0.5em;
+                gap: 1rem;
+            }
 
             .rescue-card {
                 display: flex;
@@ -244,16 +297,20 @@ main {
             border-radius: 8px;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 
+            @media (max-width: 768px) {
+                max-width: 280px;
+            }
+
+            @media (max-width: 360px) {
+                max-width: 90%;
+            }
+
             p {
                 margin: 0;
             }
 
             .donation-address {
                 margin-top: 0.6rem;
-
-                p {
-                    font-size: 1.75rem;
-                }
             }
         }
     }
@@ -272,21 +329,20 @@ main {
                 border-radius: 8px;
                 box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 
+                @media (max-width: 768px) {
+                    min-width: 280px;
+                }
+
+                @media (max-width: 360px) {
+                    min-width: 90%;
+                }
+
                 p {
                     margin: 0;
                 }
 
                 .contact-address {
                     margin-top: 0.6rem;
-
-                    p {
-                        font-size: 1.75rem;
-
-                        a {
-                            color: var(--primary-color);
-                            font-weight: 700;
-                        }
-                    }
                 }
             }
         }
@@ -297,6 +353,10 @@ main {
     background-color: var(--nav-background-color);
     color: var(--primary-color);
     text-align: center;
-    padding: 1rem 0;
+    padding: 1rem;
     margin-top: auto;
+
+    p {
+        margin: 0;
+    }
 }
